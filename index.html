@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piggyvest Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+    <body>
+      <!-- Header Section -->
+      <header>
+          <!--nav section-->
+          <nav class="nav-container scroll">
+              <div class="containers nav-content" >
+                  <div class="logo">
+                      <Div class="nav_piggyimage">
+                          <a href="#"><img class="piggyimg" src="icons/logo.svg" alt="Piggyvest Logo" /></a>
+                      </Div>
+                      <ul class="nav-links">
+                          
+                          <!-- <li><a class="nav-socials" href="#">Save</a></li> -->
+                              <div class="flex--2 pointer link-caret"><a href="/#save">Save</a><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" height="17" width="17" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M112 184l144 144 144-144"></path></svg></div>
+                          <li><a class="nav-socials" href="#">Invest</a></li>
+                          <li><a class="nav-socials" href="#">Stories</a></li>
+                          <li><a class="nav-socials" href="#">FAQs</a></li>
+                          <div class="flex--2 pointer link-caret"><a href="/">Resources</a><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 512 512" height="17" width="17" xmlns="http://www.w3.org/2000/svg"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="48" d="M112 184l144 144 144-144"></path></svg></div>
+                      </ul> 
+                  </div>
+                  <div class="sign-details">
+                      <img class="hamburger" src="icons/hamburger.png" alt="png">
+                      <div class="sign-in">
+                          <button class="singn-btn">sign in</button>
+                          <button class="btn-signup">Create free account</button>
+                      </div>
+                  </div>
+              </div>
+          </nav>      
+        </header>
+        <div class="flex flex-row justify-center" >
+            <div class="flex flex-col justify-flexstart">
+                <div>
+                    <svg>
+
+                    </svg>
+                    <p></p>
+                </div>
+                <div >
+                    <h1></h1>
+                    <p></p>
+                </div>
+                <div  class="">
+                    <button>
+
+                    </button>
+                    <button>
+
+                    </button>
+                </div>
+            </div>
+            <div>
+
+            </div>
+
+        </div>
+        <!-- Main Content Section -->
+        <main>
+            <section class="hero-section hero-header">
+                <div class="containers hero-content-section">
+                    <div class="hero-content">
+                        <div class="hero-tagline">
+                            <a class="announcement" href="/reports/2024" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 15.9904C31.9832 13.4471 29.9905 11.3781 27.4809 11.2432C28.2923 10.3396 28.7026 9.20001 28.7026 8.05704C28.6902 6.8455 28.2373 5.60924 27.3078 4.6798C25.4973 2.89285 22.6258 2.8389 20.7557 4.51909C20.6905 3.30643 20.1746 2.21066 19.3666 1.40147C18.5012 0.552945 17.3065 0 15.9916 0C13.4483 0.0168581 11.3792 2.00948 11.2443 4.51909C10.3407 3.70765 9.20115 3.29744 8.05817 3.29744C6.84663 3.3098 5.61037 3.76272 4.6798 4.69216C2.89285 6.50272 2.83891 9.37421 4.5191 11.2443C2.00949 11.3792 0.0168581 13.4471 0 15.9916C0 17.3065 0.554079 18.5012 1.40148 19.3666C2.20954 20.1746 3.30644 20.6905 4.5191 20.7557C2.84003 22.6258 2.89285 25.4973 4.6798 27.3078C5.61037 28.2384 6.84551 28.6913 8.05704 28.7026C9.20002 28.7026 10.3396 28.2912 11.2432 27.4809C11.3781 29.9905 13.446 31.9831 15.9905 32C17.3054 32 18.5001 31.4459 19.3654 30.5985C20.1735 29.7905 20.6894 28.6936 20.7545 27.4809C22.6247 29.1611 25.4962 29.1072 27.3067 27.3202C28.2373 26.3896 28.6902 25.1545 28.7014 23.943C28.7014 22.8 28.2901 21.6604 27.4798 20.7568C28.6924 20.6916 29.7893 20.1757 30.5974 19.3677C31.4459 18.5023 31.9989 17.3076 31.9989 15.9927L32 15.9904Z" fill="#FFE201" class="flower"></path><g class="book-icon"><path fill-rule="evenodd" clip-rule="evenodd" d="M20.6667 11.3335C20.6667 10.9653 20.3682 10.6668 20 10.6668L12 10.6668C11.6318 10.6668 11.3333 10.9653 11.3333 11.3335L11.3333 20.6668C11.3333 21.035 11.6318 21.3335 12 21.3335L20 21.3335C20.3682 21.3335 20.6667 21.035 20.6667 20.6668L20.6667 11.3335ZM20 9.3335C21.1046 9.3335 22 10.2289 22 11.3335L22 20.6668C22 21.7714 21.1046 22.6668 20 22.6668L12 22.6668C10.8954 22.6668 10 21.7714 10 20.6668L10 11.3335C10 10.2289 10.8954 9.3335 12 9.3335L20 9.3335Z" fill="black"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M12 14.0002C12 13.632 12.2985 13.3335 12.6667 13.3335H19.3333C19.7015 13.3335 20 13.632 20 14.0002C20 14.3684 19.7015 14.6668 19.3333 14.6668H12.6667C12.2985 14.6668 12 14.3684 12 14.0002Z" fill="black"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M12 12.0002C12 11.632 12.2985 11.3335 12.6667 11.3335H15.3333C15.7015 11.3335 16 11.632 16 12.0002C16 12.3684 15.7015 12.6668 15.3333 12.6668H12.6667C12.2985 12.6668 12 12.3684 12 12.0002Z" fill="black"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M18 19.3332C18.3682 19.3332 18.6667 19.0347 18.6667 18.6665V17.3332C18.6667 16.965 18.3682 16.6665 18 16.6665H14C13.6318 16.6665 13.3333 16.965 13.3333 17.3332V18.6665C13.3333 19.0347 13.6318 19.3332 14 19.3332H18ZM20 18.6665C20 19.7711 19.1046 20.6665 18 20.6665H14C12.8954 20.6665 12 19.7711 12 18.6665V17.3332C12 16.2286 12.8954 15.3332 14 15.3332H18C19.1046 15.3332 20 16.2286 20 17.3332V18.6665Z" fill="black"></path></g></svg><span>The 2024 PiggyVest Savings Report</span><svg width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 15L1.95959 8.28283C1.98639 8.09522 1.9864 7.90475 1.95959 7.71715L1 0.999975" stroke="#00D9EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="right-arrow"></path></svg></a>
+                        </div>    
+                        <div class="hero-text-content">
+                            <h2 class="hero-head">The Better Way to </br> Save & Invest</h2>
+                            <p class="her-text">Piggyvest helps over 6 million customers achieve their financial goals by helping them save and invest with ease.</p>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <button class="">
+                                <img class="apple-img" src="icons/whiteAppleLogo.svg" alt="icon">
+                                <p>Get on Andriod</p>
+                            </button>
+                            <button class="">
+                                <img class="googl-img" src="icons/google-icon.svg" alt="icon">
+                                <p>Get on Andriod</p>
+                            </button>
+                        </div>
+                    </div>
+                    <!--hero image-->
+                    <div class="hero-image">
+                        <img class="heroimg" src="icons/pexels-ketut-subiyanto-4350099.avif" alt="Hero Image">
+                        <!-- hero-image-tags -->
+                            <div class="img-img-hero hero-img-tags">
+                            <img class="img-img-hero hero1" src="icons/hero1.png" alt="">
+                            <img class="img-img-hero hero2" src="icons/hero2.png" alt="">
+                            <img class="img-img-hero hero3" src="icons/hero3.png" alt="">
+                            <img class="img-img-hero hero4" src="icons/hero4.png" alt="">
+                            <img class="img-img-hero hero5" src="icons/hero5.png" alt="">
+                            <img class="img-img-hero hero6" src="icons/hero6.png" alt="">
+                            </div>
+
+                    </div>
+                </div>
+                
+                
+            </section>
+            <!--features section-->
+            <section class="features-section">
+                <div class="containers security-sec">
+                    <div class="image-security">
+                        <img class="secturity-img" src="icons/securitylock (1).svg" alt="lock">
+                    </div>
+                    <div class="security-content">
+                        <h3 class="sect-heading">Your security is our priorit</h3>
+                        <p class="sect-text">PiggyVest uses the highest level of Internet Security and it is secured by 256 bits SSL security encryption to ensure that your information is completely protected from fraud.</p>
+                        <div class="arrow">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#122231" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#122231" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                            <a class="bold-link" href="">More on our security measures</a>
+                        </div>
+                    </div>
+                </div>
+            </section>    
+            <section class="many-ways">
+                <div class="containers cntent-many">
+                    <div class="content-many">
+                        <h3 class="many-head">Many ways to build your savings</h3>
+                        <p class="many-text">Earn 12%–20% interest per annum when you save with any of these Piggyvest plans.</p>
+                        </p>
+                    </div>
+
+                
+                    <div class="main-cards">
+                        <!-- cards -->
+                        <div class="automated">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng">Automated Savings</h3>
+                                        <p class="auto-texting">
+                                        Build a dedicated savings faster on your terms, automatically or manually. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                            <div class="icon-blue">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path  d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+                                            </div>
+                                            
+                                            <p class="paraa-auto">
+                                                PiggyVest
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/PB MD Oct 25.png" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                        <!-- cards -->
+                        <div class="automated fixed-saving">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng fixed-head">Fixed Savings</h3>
+                                        <p class="auto-texting">
+                                        Lock money away for a fixed duration without having access to it until maturity. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+            
+                                            <p class="paraa-auto fixed-head">
+                                                safelock
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/iPhone 14 - Oct 8.png" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                        <!-- cards -->
+                        <div class="automated goal-saving">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng goal-head">Goal-oriented Savings</h3>
+                                        <p class="auto-texting">
+                                        Save towards multiple goals on your own or with a group. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+            
+                                            <p class="paraa-auto goal-head">
+                                                Target savings
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/iphonw.avif" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                        <!-- cards -->
+                        <div class="automated Emergency">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng Emergency-head">Emergency Savings</h3>
+                                        <p class="auto-texting">
+                                        Save, transfer, manage, organise, and withdraw your money at any time. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+            
+                                            <p class="paraa-auto Emergency-head">
+                                                Flex naira
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/flex naira.avif" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                        <!-- cards -->
+                        <div class="automated Dollar">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng Dollar-head">Dollar Savings</h3>
+                                        <p class="auto-texting">
+                                        Save and grow your money in Dollars. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+            
+                                            <p class="paraa-auto Dollar-head">
+                                                Flex Dollar
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/FD MD Oct 25.png" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                        <!-- cards -->
+                        <div class="automated HouseMoney">
+                            <a class="" href="">
+                                <div class="auto-card">
+                                    <div class="auto-conten">
+                                        <h3 class="auto-headng house-head">HouseMoney</h3>
+                                        <p class="auto-texting">
+                                        Save and grow your money in Dollars. 
+                                        </p>
+                                        <div class="auto-sub-title">
+                                                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#003399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-path"></path></svg>
+            
+                                            <p class="paraa-auto house-head">
+                                                Flex Dollar
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="autoo-img">
+                                        <img class="auto-img" src="icons/iPhone 14 - 1.png" alt="oct">
+                                    </div>
+                                </div>  
+                            </a>
+                        </div>
+                    </div>    
+                </div>
+                
+                
+                
+            </section> 
+            <!--investments sections-->
+            <section class="diverse">
+                <div class="diverse-content">
+                    <div class="divese-text">
+                        <h3 class="diverse-headig">Diverse ways to Invest</h3>
+                        <p class="diverse-parag">Grow your money and invest for your future confidently.</p>
+                    </div>
+                    <div class="investment-box">
+                        <div class="box-invest">
+                            <h3 class="box-invest-heading">Earn Up to 35% returns</h3>
+                            <p class="box-invest-text">
+                                Invest securely and confidently on the go. Grow your money confidently by investing in pre-vetted investment opportunities.
+                            </p>
+                            <div class="sub-title">
+                                <svg class="arrow-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 10L20 15L15 20" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M4 4V11C4 12.0609 4.42143 13.0783 5.17157 13.8284C5.92172 14.5786 6.93913 15 8 15H20" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                                <p class="para-auto">
+                                    Learn about investments
+                                </p>
+                                
+                            </div>
+                            
+                        </div>
+                        <div class="img-box">
+                            <img class="box-invest" src="icons/iphoneInvest.avif" alt="">
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                
+            </section>
+            <!--saver section-->
+            <section class="saver">
+                <div class="containers">
+                    <div class="saver-content">
+                        <h3 class="saver-heading">Meet Our Saver of the Month</h3>
+                        <p class="saver-text">Every month, we shine a spotlight on one saver, asking them about their savings culture and how Piggyvest has helped them.</p>
+                    </div>
+                    
+                    <div class="saver-video">
+                        <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/-QiqJOe2h0s?si=-GcmvZbCbHpRp9XR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </section>
+            <!--customers section-->
+            <section class="customers">
+                <div class="containers">
+                    <div class="row">
+                        <div class="row1">
+                            <div class="testimonials">
+                                <div class="testy">
+                                    <div class="box pointer">
+                                        <small>Saturday, 27th of January 2024 by 00:51 AM</small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/ezinne.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Ezinne B</h6>
+                                                <p>
+                                                    Hi lovelies, my name is Ezinne, I came to know about piggy vest from a very close friend of mine, whom I narrated how am not able to save up money to build my business and also invest, so she advised me to try using Piggyvest, at first I was scared, but I took a bold step one faithful day, that was the best decision I  made for myself, after downloading it from play store, I registered, that was how I said bye-bye to having nothing to show at the end of every year, I joined several saving groups, I became conscious of how I spend money.h I enrolled for My BSC in an open university, Do you know that before the time to pay my school fees, I had already saved up for that, all thanks to Piggyvest. I created a saving target, named Save more than you spend. This is the mentality I gained from my 3years of using this saving platform, you can achieve whatever you set your mind to do, and work towards it. I am glad to announce that piggy vest is one of my secrets to poverty libration.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box pointer">
+                                        <small>Friday, 22nd of December 2023 by 03:23 AM</small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/ogbonna.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Ogbonna M</h6>
+                                                <p>
+                                                    Piggy vest has helped me learn how to save money and they also give an interest per annum
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box pointer">
+                                        <small>Saturday, 27th of January 2024 by 00:51 AM</small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/ezinne.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Ogbonna M</h6>
+                                                <p>
+                                                    Hi lovelies, my name is Ezinne, I came to know about piggy vest from a very close friend of mine, whom I narrated how am not able to save up money to build my business and also invest, so she advised me to try using Piggyvest, at first I was scared, but I took a bold step one faithful day, that was the best decision I  made for myself, after downloading it from play store, I registered, that was how I said bye-bye to having nothing to show at the end of every year, I joined several saving groups, I became conscious of how I spend money.h I enrolled for My BSC in an open university, Do you know that before the time to pay my school fees, I had already saved up for that, all thanks to Piggyvest. I created a saving target, named Save more than you spend. This is the mentality I gained from my 3years of using this saving platform, you can achieve whatever you set your mind to do, and work towards it. I am glad to announce that piggy vest is one of my secrets to poverty libration.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box pointer">
+                                        <small>Tuesday, 23rd of January 2024 by 22:00 PM</small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/ahalaja.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Faousiyah A</h6>
+                                                <p>
+                                                    They help me to have extra savings apart from my bank account and it's easy and trusted
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box pointer">
+                                        <small><small>Tuesday, 2nd of January 2024 by 00:20 AM</small></small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/massive.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Christianah I</h6>
+                                                <p>
+                                                    I saw the Piggyvest advertisement on BBNaija show 2022 and checked the website. I was looking for someone to save me from constant ATM withdrawals because it was like one straw was sucking up money from my savings account. 
+                                                    Piggyvest has really helped me in the cause of my business, it has been amazing saving my money with them, especially the Piggy Bank. I encourage you all to give them a trial by investing your money today, you will thank me later. I am a living testimony, no scam here! A big thank you to the amazing people behind it.
+                                                    I saved a paltry sum to check if it was true, changed my free withdrawal day to take my money back and since then I stuck to saving. I tried the safelock in September and I'm gearing up to use it for its purpose soon. Honestly, words can barely express my joy at finding this life-saving platform that has helped reduce my compulsive spending. Thanks to #PIGGYVEST #TEAM AND CO.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="box pointer">
+                                        <small><small>Friday, 22nd of December 2023 by 03:23 AM</small></small>
+                                        <div class="clear-right">
+                                            <img src="imagestyle/ogbonna.jpeg" alt="ezinne" width="35" height="10">
+                                            <div>
+                                                <h6>Ogbonna M</h6>
+                                                <p>
+                                                    Piggy vest has helped me learn how to save money and they also give an interest per annum
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row2">
+                            <div class="testimonial-content">
+                                <div class="stackimg">
+                                    <img class="stackimg1" src="imagestyle/ezinne.jpeg" alt="ezinne">
+                                    <img class="stackimg" src="imagestyle/ahalaja.jpeg" alt="fausa">
+                                    <img class="stackimg" src="imagestyle/massive.jpeg" alt="massive">
+                                    <img class="stackimg" src="imagestyle/ogbonna.jpeg" alt="ogbonna">
+                                    <span>5m+</span>
+                                </div>
+                                <h4 class="headstack">Join 6+ million people who save and invest with us</h4>
+                                <div class="btn-buttons">
+                                    <a class="download-btn-full" href="">
+                                        <img class="" src="icons/whiteAppleLogo.svg" alt="icon" width="16px" height="20px">
+                                        <p>Get on Andriod</p>
+                                    </a>
+                                    <a class="download-btn-full" href="">
+                                        <img class="" src="icons/google-icon.svg" alt="icon" width="21" height="21"> 
+                                        <p>Get on Andriod</p> 
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="funding-features">
+                <div class="containers">
+                    <h3 class="brand-head">As featured in</h3>
+                    <div class="funding-content">
+                        <div class="funding-image">
+                            <img class="brand-img" src="imagestyle/tclogo@2x techcab.png" alt="png">
+                        </div>
+                        <div class="funding-image">
+                            <img class="brand-img" src="imagestyle/output cnc - Copy.png" alt="png">
+                        </div>
+                        <div class="funding-image">
+                            <img class="brand-img" src="imagestyle/brand1 tch crunch.png" alt="png">
+                        </div>
+                        <div class="funding-image">
+                            <img class="brand-img" src="imagestyle/pym-removebg-preview.svg" alt="png">
+                        </div>
+                        <div class="funding-image">
+                            <img class="brand-img" src="imagestyle/fast.svg" alt="png">
+                        </div>
+                        <div class="funding-image">
+                            <img class="brand-img" src="icons/cio.svg" alt="png">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>       
+        <!--footer-->
+        <footer class="footor">
+            <div class="containers footer-container">
+                <div class="footer-content">
+                    <div class="footer-log">
+                        <div class="foot-logo-div">
+                            <img class="foot-logo-ing lo-foot" src="icons/log22.svg" alt="png">
+                            <img class="foot-logo-ing" src="imagestyle/compliance-378fe121550ceac55d0eeb8c5edac2e7com.avif" alt="png">
+                        </div>
+                        
+                    </div>
+
+                
+                    <ul class="footer-links1">
+                        <li><a class="text-foot" href="#">products</a></li>
+                        <li><a href="#">Piggybank</a></li>
+                        <li><a href="#">invest</a></li>
+                        <li><a href="#">safelock</a></li>
+                        <li><a href="#">target savings</a></li>
+                        <li><a href="#">Flex Naira</a></li>
+                        <li><a href="#">Flex Dolar</a></li>         
+                    </ul>
+                
+
+                        
+                    <ul class="footer-links2">
+                        <li><a class="text-foot" href="#">company</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Blog</a></li>         
+                    </ul>
+
+                    
+                    
+                    <ul class="footer-links3">
+                        <li><a class="text-foot" href="#">Legal</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Security</a></li>         
+                    </ul>
+                    
+                    <div class="footer-social"> 
+                        <ul class="footer-social2">
+                            <li><a href="#"><img src="icons/facebok.svg" alt=""></a></li>
+                            <li><a href="#"><img src="icons/inster.svg" alt=""></a></li>
+                            <li><a href="#"><img src="icons/twitter.svg" alt=""></a></li>
+                            <li><a href="#"><img src="icons/tiktok.svg" alt=""></a></li>
+                            <li><a href="#"><img src="icons/youtube.svg" alt=""></a></li>         
+                        </ul>
+                        <div class="foot-contact">
+                            <a href="#"><p>Tesmot house, Abdulrahman Okene close, Victoria Island, Lagos, Nigeria.</p></a>
+                            <a href="#"><p>contact@piggyvest.com</p></a>
+                            <a href="#"><p>+234 700 933 9339</p></a>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="footer-about">
+                    <hr>
+                    <p class="about-text1">Piggyvest (formerly piggybank.ng) is the leading online savings & investing platform in Nigeria. For over 9 years, our customers have saved and invested billions of Naira that they would normally be tempted to spend.</p>
+                    <p class="about-text2">2016 - 2025 PiggyTech Global Limited - RC 1405222</p>
+                </div>
+            </div>    
+            
+        </footer>
+    </body>
+</html>
